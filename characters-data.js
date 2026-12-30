@@ -292,5 +292,26 @@ const characters = [
         "related": "",
         "species": "",
         "creator": ""
+    },
+    {
+        "name": "1899-12-30T09:28:40.000Z",
+        "affiliation": "軍人",
+        "x": "",
+        "intro": "",
+        "age": "",
+        "gender": "",
+        "birthday": "",
+        "likes": "",
+        "dislikes": "",
+        "hobby": "",
+        "detailProfile": "フォームを送信",
+        "executiveRole": "",
+        "bureaucratRole": "",
+        "militaryRole": "",
+        "timeline": "",
+        "authorMemo": "",
+        "related": "",
+        "species": "",
+        "creator": ""
     }
 ];
