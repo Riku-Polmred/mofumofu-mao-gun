@@ -1,5 +1,6 @@
 const characters = [
     {
+        "id": "000001",
         "name": "",
         "affiliation": "",
         "x": "",
@@ -21,6 +22,7 @@ const characters = [
         "creator": ""
     },
     {
+        "id": "000002",
         "name": "リク・ポルムレッド",
         "affiliation": "幹部",
         "x": "https://x.com/BlueWaveMurder",
@@ -42,6 +44,7 @@ const characters = [
         "creator": ""
     },
     {
+        "id": "000003",
         "name": "さくら",
         "affiliation": "空軍",
         "x": "https://x.com/bluewave0327",
@@ -63,6 +66,7 @@ const characters = [
         "creator": ""
     },
     {
+        "id": "000004",
         "name": "リク",
         "affiliation": "官僚",
         "x": "https://x.com/bluewave0327",
@@ -84,6 +88,7 @@ const characters = [
         "creator": ""
     },
     {
+        "id": "000005",
         "name": "じゃあこれか",
         "affiliation": "軍人",
         "x": "",
@@ -105,6 +110,7 @@ const characters = [
         "creator": ""
     },
     {
+        "id": "000006",
         "name": "もうええやん",
         "affiliation": "官僚",
         "x": "",
@@ -126,6 +132,7 @@ const characters = [
         "creator": ""
     },
     {
+        "id": "000007",
         "name": "30日",
         "affiliation": "官僚",
         "x": "",
@@ -147,7 +154,8 @@ const characters = [
         "creator": ""
     },
     {
-        "name": "1899-12-30T09:24:40.000Z",
+        "id": "000008",
+        "name": "1899/12/30",
         "affiliation": "軍人",
         "x": "",
         "intro": "",
@@ -168,7 +176,8 @@ const characters = [
         "creator": ""
     },
     {
-        "name": "1899-12-30T09:28:40.000Z",
+        "id": "000009",
+        "name": "17:51",
         "affiliation": "軍人",
         "x": "",
         "intro": "",
@@ -189,6 +198,7 @@ const characters = [
         "creator": ""
     },
     {
+        "id": "000010",
         "name": "もう最後がいいって",
         "affiliation": "にこ",
         "x": "",
@@ -210,6 +220,7 @@ const characters = [
         "creator": ""
     },
     {
+        "id": "000011",
         "name": "もうさわらん",
         "affiliation": "軍人",
         "x": "",
@@ -231,6 +242,7 @@ const characters = [
         "creator": ""
     },
     {
+        "id": "000012",
         "name": "合言葉１",
         "affiliation": "官僚",
         "x": "",
@@ -252,6 +264,7 @@ const characters = [
         "creator": ""
     },
     {
+        "id": "000013",
         "name": "これでどう",
         "affiliation": "幹部",
         "x": "",
