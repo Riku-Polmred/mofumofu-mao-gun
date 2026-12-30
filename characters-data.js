@@ -273,7 +273,7 @@ const characters = [
         "creator": ""
     },
     {
-        "name": "1914-01-11T09:47:00.000Z",
+        "name": "1899-12-30T09:24:40.000Z",
         "affiliation": "軍人",
         "x": "",
         "intro": "",
