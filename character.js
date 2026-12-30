@@ -20,6 +20,7 @@ function loadCharacter() {
     }
 
     title.textContent = character.name;
+document.getElementById("character-id").textContent = "ID: " + character.id;
 
     let role = "";
 
