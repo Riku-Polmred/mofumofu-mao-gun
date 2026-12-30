@@ -250,5 +250,26 @@ const characters = [
         "related": "",
         "species": "",
         "creator": ""
+    },
+    {
+        "name": "これでどう",
+        "affiliation": "幹部",
+        "x": "",
+        "intro": "",
+        "age": "",
+        "gender": "",
+        "birthday": "",
+        "likes": "",
+        "dislikes": "",
+        "hobby": "",
+        "detailProfile": "フォームを送信",
+        "executiveRole": "",
+        "bureaucratRole": "",
+        "militaryRole": "",
+        "timeline": "",
+        "authorMemo": "",
+        "related": "",
+        "species": "",
+        "creator": ""
     }
 ];
