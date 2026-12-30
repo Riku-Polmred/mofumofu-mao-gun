@@ -284,5 +284,27 @@ const characters = [
         "related": "",
         "species": "",
         "creator": ""
+    },
+    {
+        "id": "14",
+        "name": "これで勘弁して",
+        "affiliation": "幹部",
+        "x": "",
+        "intro": "",
+        "age": "",
+        "gender": "",
+        "birthday": "",
+        "likes": "",
+        "dislikes": "",
+        "hobby": "",
+        "detailProfile": "フォームを送信",
+        "executiveRole": "",
+        "bureaucratRole": "",
+        "militaryRole": "",
+        "timeline": "",
+        "authorMemo": "",
+        "related": "",
+        "species": "",
+        "creator": ""
     }
 ];
