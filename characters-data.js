@@ -187,5 +187,26 @@ const characters = [
         "related": "",
         "species": "",
         "creator": ""
+    },
+    {
+        "name": "もう最後がいいって",
+        "affiliation": "にこ",
+        "x": "",
+        "intro": "",
+        "age": "",
+        "gender": "",
+        "birthday": "",
+        "likes": "",
+        "dislikes": "",
+        "hobby": "",
+        "detailProfile": "フォームを送信",
+        "executiveRole": "",
+        "bureaucratRole": "",
+        "militaryRole": "",
+        "timeline": "",
+        "authorMemo": "",
+        "related": "",
+        "species": "",
+        "creator": ""
     }
 ];
