@@ -229,5 +229,26 @@ const characters = [
         "related": "",
         "species": "",
         "creator": ""
+    },
+    {
+        "name": "合言葉１",
+        "affiliation": "官僚",
+        "x": "",
+        "intro": "",
+        "age": "",
+        "gender": "",
+        "birthday": "",
+        "likes": "",
+        "dislikes": "",
+        "hobby": "",
+        "detailProfile": "フォームを送信",
+        "executiveRole": "",
+        "bureaucratRole": "",
+        "militaryRole": "",
+        "timeline": "",
+        "authorMemo": "",
+        "related": "",
+        "species": "",
+        "creator": ""
     }
 ];
