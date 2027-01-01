@@ -20,8 +20,8 @@ function loadCharacter() {
     }
 
     title.textContent = character.name;
-document.getElementById("character-id").textContent = "ID: " + character.id;
-
+document.getElementById("character-id").textContent =
+    "ID: " + String(character.id).padStart(6, "0");
     let role = "";
 
     if (character.affiliation === "幹部") {
